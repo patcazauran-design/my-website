@@ -1,0 +1,22 @@
+.banner {
+  /* 1. Set a flat filter on top of the background image */
+  background-image: linear-gradient(rgba(13,27,62,0.6), rgba(13,27,62,0.6)), url(../../images/background.jpg);
+  /* 2. Make the background image cover the banner */
+  background-size: cover;
+  /* 3. Center the image */
+  background-position: center;
+  padding: 150px 0px;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 40px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
